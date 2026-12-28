@@ -38,12 +38,12 @@ My goal is to become a **Full Stack Developer & AI Engineer**, expanding my know
 
 - 🔹 [Git & GitHub Practice](https://github.com/engabdifatah12/git-githup-ls)
 - 🔹 [Portfolio Website](https://github.com/engabdifatah12/engshiiha)
-- 🌐 [Live Portfolio](https://shiikha.netlify.app/)
+- 🌐 [Live Portfolio](https://engshiikha.netlify.app/)
 
 ## 📫 Connect With Me
 
 - 📧 **Email:** [iengabdifatah@gmail.com](mailto:iengabdifatah@gmail.com)
-- 🌐 **Portfolio:** [shiikha.netlify.app](https://shiikha.netlify.app/)
+- 🌐 **Portfolio:**(https://engshiikha.netlify.app/)
 - 📘 **Facebook:** [Connect with me](https://www.facebook.com/share/1DxZkjW8Yo/)
 
 ---
