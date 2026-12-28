@@ -37,7 +37,7 @@ My goal is to become a **Full Stack Developer & AI Engineer**, expanding my know
 ## 📂 Projects
 
 - 🔹 [Git & GitHub Practice](https://github.com/engabdifatah12/git-githup-ls)
-- 🔹 [Portfolio Website](https://github.com/engabdifatah12/engshiiha)
+- 🔹 [Portfolio Website](https://github.com/engabdifatah12/profile-page)
 - 🌐 [Live Portfolio](https://engshiikha.netlify.app/)
 
 ## 📫 Connect With Me
